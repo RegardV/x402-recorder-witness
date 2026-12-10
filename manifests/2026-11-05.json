@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-05",
+  "files": [
+    {
+      "name": "base-settlements-19.jsonl.gz",
+      "sha256": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+      "records": 0,
+      "status": "disabled"
+    },
+    {
+      "name": "catalogs-19.jsonl.gz",
+      "sha256": "8a9281c3a5f5b4265fc07c3dafa5ea16c85a9bec66e6c8d17612078612694051",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-20.jsonl.gz",
+      "sha256": "6e80747e76057bf82580626da3b198abebfda0465bfcf2f485751c96d0dce142",
+      "records": 1,
+      "status": "partial"
+    },
+    {
+      "name": "catalogs-21.jsonl.gz",
+      "sha256": "c82a4b1a1a8606bb52fceb3d49c10c2fbacd5214af3e36bd2dbdfc1b69086c3a",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-22.jsonl.gz",
+      "sha256": "28fd9f5b24b0fc217c7a8952bdc61bff3b9ba435c4dfa5de9db3b0876a6cba85",
+      "records": 1,
+      "status": "partial"
+    },
+    {
+      "name": "catalogs-23.jsonl.gz",
+      "sha256": "925fe3d00c512a352324f71f258df50c359f51a04e52d098dc5bbeabfb9c318b",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "payai-19.jsonl.gz",
+      "sha256": "dd8cefac2e3e63a0a09bc41e514b6b6328c5ec7849ed9be478e2a2a52fdd5391",
+      "records": 6,
+      "status": "ok"
+    },
+    {
+      "name": "payai-20.jsonl.gz",
+      "sha256": "8ff79f50408e2e5680e04f2b58b16c688df5e75832d2b38ad61e07b4bd9911d0",
+      "records": 7,
+      "status": "ok"
+    },
+    {
+      "name": "payai-21.jsonl.gz",
+      "sha256": "4f813172cfb8060cb6d5b9e787898f8bd46abbb121842bd0d0d1eac824c6ba95",
+      "records": 48,
+      "status": "ok"
+    },
+    {
+      "name": "payai-22.jsonl.gz",
+      "sha256": "9dc9827bf5732649d18af283c92450deed8ce484d321aa7181eb03e63dc2a20e",
+      "records": 580,
+      "status": "ok"
+    },
+    {
+      "name": "payai-23.jsonl.gz",
+      "sha256": "bca5f5fd8a9f5190ac143bcc2084189e1f33fd61a58a24a2a8b036563e97fd83",
+      "records": 129,
+      "status": "ok"
+    },
+    {
+      "name": "payai-baseline-19.jsonl.gz",
+      "sha256": "265d2457b831a1dab3363baed53754864acdd2ef4ddc8b1c63b296deda69cdfd",
+      "records": 9923,
+      "status": "ok"
+    },
+    {
+      "name": "xrpl-settlements-19.jsonl.gz",
+      "sha256": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+      "records": 0,
+      "status": "disabled"
+    }
+  ],
+  "prev_chain": "35f7ad3b0aedae9b5eb52d7884e7ada40bc02408fa3953fbd981fe7c6f6e5a9e",
+  "chain_sha256": "1aca12b35b3df377bb70bc1d2a36f3b1a9a7fb176c37aec52cfbd47cd1eb0cff"
+}

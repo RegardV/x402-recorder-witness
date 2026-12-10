@@ -1,0 +1,133 @@
+{
+  "date": "2026-10-16",
+  "files": [
+    {
+      "name": "base-settlements-02.jsonl.gz",
+      "sha256": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+      "records": 0,
+      "status": "disabled"
+    },
+    {
+      "name": "catalogs-00.jsonl.gz",
+      "sha256": "f733984cdf3d094caf8c861bd1aeeaabcaf3b96e49cf8f95926e3735638a8a76",
+      "records": 1,
+      "status": "partial"
+    },
+    {
+      "name": "catalogs-01.jsonl.gz",
+      "sha256": "c1070b61de6950a53033973e7ab68bbec4cec842c8969ad90b2df2f6c8b44e14",
+      "records": 1,
+      "status": "partial"
+    },
+    {
+      "name": "catalogs-02.jsonl.gz",
+      "sha256": "cb8bb69c61966cd5008e1e9a99730e17ac2d2365225063fb49e66a2ca79608bd",
+      "records": 1,
+      "status": "partial"
+    },
+    {
+      "name": "catalogs-03.jsonl.gz",
+      "sha256": "541c2ab3d968d0e17b5fbd92786838bb2c45f6e0aebe6752db9728a0c496ccac",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-04.jsonl.gz",
+      "sha256": "ed62c61702bc8073021a2084ca7821b02c56049ad8032548809e5ccdc97b4a52",
+      "records": 1,
+      "status": "partial"
+    },
+    {
+      "name": "catalogs-05.jsonl.gz",
+      "sha256": "c887c4397746d6b31fe95e6ea36dc23e40f517796a13a66b179d872f04fff797",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-06.jsonl.gz",
+      "sha256": "c5324d55792ad74fced1de0ab7b1d9f617080041d29bdc8be9b24a396b2fe9e2",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-07.jsonl.gz",
+      "sha256": "e5ba97e608fa61ef84cc51533b37c7fb7906c0d86f6af5e8890efeece901f65a",
+      "records": 1,
+      "status": "partial"
+    },
+    {
+      "name": "catalogs-08.jsonl.gz",
+      "sha256": "cc3839cf1bce21536915288721200673f588d212a27fe0733b0dfb26f75df55d",
+      "records": 1,
+      "status": "partial"
+    },
+    {
+      "name": "payai-00.jsonl.gz",
+      "sha256": "74e3acd7bc56d14a988fccbdc80700dbbe45212ed4c7fda6706d7eacd99e25c8",
+      "records": 17,
+      "status": "ok"
+    },
+    {
+      "name": "payai-01.jsonl.gz",
+      "sha256": "63eb226a58d0a5327f0dc5aecce4624286f660fbd1ffc630f4438eb4e6e660b6",
+      "records": 11,
+      "status": "ok"
+    },
+    {
+      "name": "payai-02.jsonl.gz",
+      "sha256": "de946d543dba8c2d2da0b553ccf89a3806d4ecfec49028cf73fc9cd26a6f5b03",
+      "records": 10,
+      "status": "ok"
+    },
+    {
+      "name": "payai-03.jsonl.gz",
+      "sha256": "bb50f80584d3e32b8e77174df0687c26c18b810d35f6e12e6b1beadc2400a023",
+      "records": 12,
+      "status": "ok"
+    },
+    {
+      "name": "payai-04.jsonl.gz",
+      "sha256": "5339498297aff522955ec85158cff77eb20ecb23800a333b91e43fa8f69f3a39",
+      "records": 15,
+      "status": "ok"
+    },
+    {
+      "name": "payai-05.jsonl.gz",
+      "sha256": "cc65d6a24f7ebfe7beeb63010e5b1f5e25c63e38d3b56799759987b2fb49f1bb",
+      "records": 11,
+      "status": "ok"
+    },
+    {
+      "name": "payai-06.jsonl.gz",
+      "sha256": "373d116501eff3dde23b8e75f996f989e20a52cbd3a931997b3a544d2b97eab0",
+      "records": 16,
+      "status": "ok"
+    },
+    {
+      "name": "payai-07.jsonl.gz",
+      "sha256": "ce8a21750645150b45be74a3af020a5a8a747c05f54c2daf7f7d5f473f2e7419",
+      "records": 10,
+      "status": "ok"
+    },
+    {
+      "name": "payai-08.jsonl.gz",
+      "sha256": "7ae8e6580c0953d9b235a519e496e3197a5bc9b02863e257401206f752d64337",
+      "records": 12,
+      "status": "ok"
+    },
+    {
+      "name": "payai-baseline-02.jsonl.gz",
+      "sha256": "7bf63eece4746797a58545e00d378d6831ad2e48ca891eac2f8bf043f4ccbbf4",
+      "records": 6233,
+      "status": "ok"
+    },
+    {
+      "name": "xrpl-settlements-02.jsonl.gz",
+      "sha256": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+      "records": 0,
+      "status": "disabled"
+    }
+  ],
+  "prev_chain": "393446b7001f9f0f0bee73eafe8b2d03a5c46d82a14b4b706892d5dc0c5b1abc",
+  "chain_sha256": "8f93c6f1c5072b26bdeb651e19ac020ffa307bc43c5af5c15e1af1b3be86f406"
+}

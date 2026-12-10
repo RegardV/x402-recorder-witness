@@ -1,0 +1,313 @@
+{
+  "date": "2026-09-06",
+  "files": [
+    {
+      "name": "base-settlements-02.jsonl.gz",
+      "sha256": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+      "records": 0,
+      "status": "disabled"
+    },
+    {
+      "name": "catalogs-00.jsonl.gz",
+      "sha256": "089bf926e3a49d8c75bec66b41fe46e636e7b3c25af3e19673f27f6dc462474f",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-01.jsonl.gz",
+      "sha256": "6050d3f25bd76ebc316f05b38755a4ee5c7acfa8a53731bc6183c4c286e7a4cf",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-02.jsonl.gz",
+      "sha256": "5f3c6eb0c892df0ce6af3731ddf2b472f4d304c1a77aa23ea40da9e7654dbb61",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-03.jsonl.gz",
+      "sha256": "6a7291e8c3482d8a91dea17925e0c44a6a60c3a013e6eeae945e991d9651137e",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-04.jsonl.gz",
+      "sha256": "839ff16b29807fdf73d2507c2d4c92f76c7d13ffd2b3625b16f7be1e868613cc",
+      "records": 1,
+      "status": "partial"
+    },
+    {
+      "name": "catalogs-05.jsonl.gz",
+      "sha256": "7411980b4084c2ed1254beeeaf73617ef444cd2dc85f09b2bda8b99e315edb24",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-06.jsonl.gz",
+      "sha256": "5f690d36687d4cbe4762121a4d4f10fc6b8b8730219e5d67480ec92880b9cc3d",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-07.jsonl.gz",
+      "sha256": "a2644cdd7e4a3804b1e8910e03b55a786b7882a475f2e9982604d628f044c60f",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-08.jsonl.gz",
+      "sha256": "7ed2e0bd076e4782c9b2c57c0e47de14fbad314691ec8b2d340da412786d0e5e",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-09.jsonl.gz",
+      "sha256": "e682e747da08b8cf10686d3bf8aac97f8c646267fec5dba20702d3b4c0f2cde2",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-10.jsonl.gz",
+      "sha256": "3d94514cf094195397fe2d053397664281f753e02b37fc57282f5002d71f674e",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-11.jsonl.gz",
+      "sha256": "9ecf3b64df8a44eb8e23046b934b8702e5966853a0e52b97fa7c5ed90901ca62",
+      "records": 1,
+      "status": "partial"
+    },
+    {
+      "name": "catalogs-12.jsonl.gz",
+      "sha256": "d8f3bc174099d8cbe12530e4c070036394ea8dadc064c24285e38d435600c321",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-13.jsonl.gz",
+      "sha256": "efe1669768717828526e39c7ee5d573c779055d54caf9c3b88d471a609c124b3",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-14.jsonl.gz",
+      "sha256": "bc3d315c3aed0ce500dbc00a6f580b40044ed2d68cc33bb005ae102ed25105ea",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-15.jsonl.gz",
+      "sha256": "f2857f160a0b72a6a6ad6b5056a43d7003dc7409dfa495412e0c53b926fb0fc6",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-16.jsonl.gz",
+      "sha256": "2ea68f76eb329c6c248c2a5b83bff9b04406915710144f0442955df720276f8f",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-17.jsonl.gz",
+      "sha256": "242bfd7a90ea60687057dcb14698fb7ce3defda42156f2246a5b68dd94703655",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-18.jsonl.gz",
+      "sha256": "15afa8c4bee6eb422b4f82d1006d8581d6423834d66946764acea1a3e89eeab8",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-19.jsonl.gz",
+      "sha256": "203f27c8bda24e3d131da8fa87f4002d9e8895bf2401d6a12e90129060860314",
+      "records": 1,
+      "status": "partial"
+    },
+    {
+      "name": "catalogs-20.jsonl.gz",
+      "sha256": "a130552378efc049dca5f376507031ff93a97f186d85ebbde6947e8b68c7020d",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "catalogs-21.jsonl.gz",
+      "sha256": "c9204dfdb655d91fdf90f4f3eb78cf74c12fd09bc2fabbef03d38694086627fe",
+      "records": 1,
+      "status": "partial"
+    },
+    {
+      "name": "catalogs-22.jsonl.gz",
+      "sha256": "2337e670a1aed4be8195945d938f0acbb1f66659e45bbebc4428bb25e578e2ce",
+      "records": 1,
+      "status": "partial"
+    },
+    {
+      "name": "catalogs-23.jsonl.gz",
+      "sha256": "9913ef7ec8fb9c051d2562c3310dcb2540f9a4c77ffbf83626207c2fde8b9f8a",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "payai-00.jsonl.gz",
+      "sha256": "1daca58a3f7e4c88e4b05135e872cb21fad6f31bf423f607a63a3318a1ca33f9",
+      "records": 2,
+      "status": "ok"
+    },
+    {
+      "name": "payai-01.jsonl.gz",
+      "sha256": "1903f9d8d10942c91d7933356f69fe4c6ab715db7830d238cedda76cdd87a333",
+      "records": 2,
+      "status": "ok"
+    },
+    {
+      "name": "payai-02.jsonl.gz",
+      "sha256": "2d922eb8b708a852905e5dbd013a3e1c67fcc15d3274d2ce6e7dcfb95858af55",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "payai-03.jsonl.gz",
+      "sha256": "9170cf296299a828c0f4d701454bb9e27595b2e75457a382d33883d67b86dc1e",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "payai-04.jsonl.gz",
+      "sha256": "a675964df895ca5e16041ef471e321ab78aa430d2ba1e6f85af7d06e01b2e29e",
+      "records": 2,
+      "status": "ok"
+    },
+    {
+      "name": "payai-05.jsonl.gz",
+      "sha256": "fe175558b5ea7e4bd01e8b0d4cb66eb7c26e3898e634b2f84f271b863291b931",
+      "records": 2,
+      "status": "ok"
+    },
+    {
+      "name": "payai-06.jsonl.gz",
+      "sha256": "52a69da4b1db7fa9200fba0805138aa5328d9b7a21285d22cc50f65b47479da4",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "payai-07.jsonl.gz",
+      "sha256": "e6ec7c55f7e20687bbec4e60ba202adf9c6a75b55706757188260d6cd697b3e1",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "payai-08.jsonl.gz",
+      "sha256": "fc2aa7be36d6a00e781a6007844b81de1d3fa038ed498081396141c9bd50be26",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "payai-09.jsonl.gz",
+      "sha256": "ff56b0c613da676a1188474daba706b6326871dddbea574c0078f7f0d4de1e53",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "payai-10.jsonl.gz",
+      "sha256": "d57ef06f0624343f8f9fba1cedf9e9598139017be16ef7fdda37d23b1272e82e",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "payai-11.jsonl.gz",
+      "sha256": "3885edadb8512fb11f34c3f96fe6e5d927ccc2f8bc8997598bb81d768480560c",
+      "records": 2,
+      "status": "ok"
+    },
+    {
+      "name": "payai-12.jsonl.gz",
+      "sha256": "79d998ddde19cfeab0be4125584a07225173f768e0857c7db4ef3405fec5665c",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "payai-13.jsonl.gz",
+      "sha256": "7ff44ac3e94b38707b0ff7112df529f94745f3e8534e95e6c163e392781e1b7c",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "payai-14.jsonl.gz",
+      "sha256": "13532e31312ec0a02fecbcd7dec63fb9ea53a9ed235dfa0127aac15f4d4225e0",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "payai-15.jsonl.gz",
+      "sha256": "c60e487910c0f9999138d9ef4dd2e5953308d271b97c5a13783117d79dead2f9",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "payai-16.jsonl.gz",
+      "sha256": "24738f7ec38e4563b73cde402a710a1d5f50e278f71d338967b68767bc8dea27",
+      "records": 2,
+      "status": "ok"
+    },
+    {
+      "name": "payai-17.jsonl.gz",
+      "sha256": "704c9ecee27f35b82d0535d48a5c9a98bd029976a36ea7f060570414dbb34fc9",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "payai-18.jsonl.gz",
+      "sha256": "60a17b3cf30b8844af882ad8f9900f6504b456ca26b6483a35fe58fc7e4c378d",
+      "records": 2,
+      "status": "ok"
+    },
+    {
+      "name": "payai-19.jsonl.gz",
+      "sha256": "a4abc42a59e1e2193757575b570b2d6f60a4e44e671167f42512fb8890a8a06b",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "payai-20.jsonl.gz",
+      "sha256": "ac3a42d23706d0a6d7bd6b8a29020fc22faab1b74bf3db880507cb5fa73f9f12",
+      "records": 2,
+      "status": "ok"
+    },
+    {
+      "name": "payai-21.jsonl.gz",
+      "sha256": "ac631f9af839fe9c0fe52a455d8b6d744d540d80387b1ff9e99cabc0307b15f4",
+      "records": 2,
+      "status": "ok"
+    },
+    {
+      "name": "payai-22.jsonl.gz",
+      "sha256": "6fd0b0ce546ef92073cb87e9bbfb7244f6a74a910d82b5bba112294b3a20e606",
+      "records": 1,
+      "status": "ok"
+    },
+    {
+      "name": "payai-23.jsonl.gz",
+      "sha256": "a862d380d7be992528488246cff55c8d0ca67478193d26bef70366a0d5396774",
+      "records": 2,
+      "status": "ok"
+    },
+    {
+      "name": "payai-baseline-02.jsonl.gz",
+      "sha256": "1e816b677b2880ac5d07ef7d0ce9817cbe1c91aa1e957f273f87337aedc66fa3",
+      "records": 20182,
+      "status": "ok"
+    },
+    {
+      "name": "xrpl-settlements-02.jsonl.gz",
+      "sha256": "59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2",
+      "records": 0,
+      "status": "disabled"
+    }
+  ],
+  "prev_chain": "975ebacfac1ce80ea6add88b2303f5f6a973aeb527b17024a0bf5a90b6a58eb1",
+  "chain_sha256": "5b3e617814f45cd48fd052ac9d951136a7b95c9348a477d31326b50afb809b1c"
+}
